@@ -1,0 +1,107 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFEDE0;
+    margin: 0;
+    padding: 0;
+    color: #5B3A29;
+    background-image: url(Images/fundo+1.webp);
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #C28B6A;
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+     background-color: rgba(139, 90, 43, 0.9); /* marrom suave */
+         color: #fff8e1;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+
+}
+
+header p {
+    font-size: 1rem;
+      color: #fff8e1;
+    margin-top: 8px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.formulario-cadastro {
+    max-width: 700px;
+    width: 100%;
+    background-color: #FFE0CC;
+    border-radius: 15px;
+    border: 2px solid #C28B6A;
+    box-shadow: 0 0 10px rgba(90, 50, 30, 0.2);
+    padding: 25px 40px;
+}
+
+fieldset {
+    border: 2px solid #B97A56;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 25px;
+    background-color: #FFF5EE;
+}
+
+legend {
+    font-weight: bold;
+    color: #5B3A29;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #C28B6A;
+    border-radius: 8px;
+    background-color: #FFF8F2;
+    color: #5B3A29;
+}
+
+.botoes {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #C28B6A;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a3684c;
+}
+
+footer {
+    background-color: rgba(139, 90, 43 );
+    color: #fff8e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 4px solid #e0b083;
+
+    bottom: 0; /* Cola na parte inferior da tela */
+    width: 100%;
+}

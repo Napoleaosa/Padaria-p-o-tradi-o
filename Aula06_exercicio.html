@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Padaria Pão & Tradição</title>
+  <link rel="stylesheet" href="aula06.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<Body>
+        <h2 id="titulo">Tabela de Cardápio</h2>
+    <table>
+        <tr>
+            <th>Categoria</th>
+            <th>Produto</th>
+            <th>Descrição</th>
+            <th>Tipo</th>
+            <th>Preço</th>
+            <th>Ações</th>
+            <th>Saiba Mais</th>
+        </tr>
+        <tr>
+            <td> <img src="Images/pao.webp" alt="Pão-Francês" width="100px" height="100px"> </td>
+            <td>Pães</td>
+            <td>Pão Francês</td>
+            <td>Tradicional pão crocante e fresquinho.</td>
+            <td>R$ 0,80 (unidade)</td>
+            <td><button class="comprar" data-produto="Pão-Francês" data-preco="0,80">Comprar</button></td>
+            <td><button class="Saiba-Mais" onclick="alert('Pão-Frances, feito na hora pro cliente')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+             <td> <img src="Images/bolo de fuba.webp" alt="bolo-de-fuba" width="100px" height="100px"> </td>
+            <td>Bolos</td>
+            <td>Bolo de Fubá</td>
+            <td>Receita caseira com um toque de erva-doce.</td>
+            <td>R$ 8,00 (fatia)</td>
+            <td><button class="comprar" data-produto="bolo-de-fuba" data-preco="8,00">Comprar</button></td>
+            <td><button class="Saiba-Mais" onclick="alert('Bolo-de-fuba - receita caseira com um toque de erva-doce.')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+             <td> <img src="Images/sonho.webp" alt="Sonho" width="100px" height="100px"> </td>
+            <td>Doces</td>
+            <td>Sonho de Creme</td>
+            <td>Recheado com creme de baunilha e açúcar polvilhado.</td>
+            <td>R$ 6,00</td>
+            <td><button class="comprar" data-produto="Sonho de Creme" data-preco="6,00">Comprar</button></td>
+            <td><button class="Saiba-Mais" onclick="alert('Recheado com creme de baunilha e açúcar polvilhado.')">Saiba Mais</button></td>
+        </tr>
+        <tr>
+             <td> <img src="Images/café.webp" alt="café" width="100px" height="100px"> </td>
+            <td>Café</td>
+            <td>Café Expresso</td>
+            <td>Café forte e encorpado.</td>
+            <td>R$ 4,00</td>
+            <td><button class="comprar" data-produto="Café Expresso" data-preco="4,00">Comprar</button></td>
+            <td><button class="Saiba-Mais" onclick="alert('Café forte e encorpado.')">Saiba Mais</button></td>
+        </tr>
+    </table>
+
+
+<!-- 🛒 CARRINHO DE COMPRAS (substituir seção antiga) -->
+<section id="carrinho-section">
+  <h2>Carrinho de Compras</h2>
+  <table id="tabela-carrinho">
+    <thead>
+      <tr>
+        <th>Produto</th>
+        <th>Preço Unitário</th>
+        <th>Quantidade</th>
+        <th>Subtotal</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="itens-carrinho">
+      <!-- Os produtos serão inseridos aqui via JS -->
+    </tbody>
+  </table>
+  <p id="total">Total: R$ 0,00</p>
+  <button id="limparCarrinho">🧹 Limpar Carrinho</button>
+</section>
+
+
+</body>
+
+
+<br>
+  
+        <section id="botoes-de-comando">
+        <button onclick="window.location.href='Aula04_exercício.html'">Voltar à HomePage</button>
+        <button type="reset">Limpar</button>
+         <button type="button" id="btnEnviar">Enviar</button>
+    
+        </section>
+
+    <h2>Tabela de Horários</h2>
+    <table>
+        <tr>
+            <th>Dia</th>
+            <th>Horário de Funcionamento</th>
+        </tr>
+        <tr>
+            <td>Segunda a Sexta</td>
+            <td>06:00 - 19:00</td>
+        </tr>
+        <tr>
+            <td>Sábado</td>
+            <td>06:00 - 18:00</td>
+        </tr>
+        <tr>
+            <td>Domingo</td>
+            <td>07:00 - 13:00</td>
+        </tr>
+        <tr>
+            <td>Feriados</td>
+            <td>Consultar disponibilidade</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/MeUh3RyT7bA?si=pS1mY5LLyMFLsK_X" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+     <script src="Aula06.js"></script>
+</Body>
+</html>

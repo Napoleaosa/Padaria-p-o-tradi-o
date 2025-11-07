@@ -1,0 +1,470 @@
+@media (min-width: 600px){
+  body{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+  }
+}
+
+@media(min-width: 400px){
+  nav{
+display: flex;
+    flex-wrap: wrap; 
+  }
+}
+
+@media(min-width: 768px){
+
+}
+
+
+@media(min-width: 992px){
+  
+}
+
+@media(min-width: 1200px){
+  body{
+    font-size: 24px;
+  }
+  section{
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+  }
+}
+
+
+@media(min-width: 1400px){
+  body {
+    font-size: 32px; 
+}
+  
+  section{
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+  }
+    
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('Images/fundo-padaria.jpg'); /* 💡 imagem suave com pães ou balcão */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    color: #4e342e;
+    background-image: url(Images/fundoprincipalhd.webp);
+}
+
+/* ======== CABEÇALHO ======== */
+header { 
+    background-color: rgba(139, 90, 43); /* marrom suave */
+    text-align: center;
+    padding: 30px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#titulo {
+    color: #fff8e1;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    text-shadow: 2px 2px #6d4c41;
+    margin: 0;
+}
+
+/* ======== SEÇÕES ======== */
+section {
+    background-color: rgba(255, 248, 240, 0.9);
+
+    margin: 40px auto;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ======== TÍTULOS ======== */
+h2 {
+    color: #8b5a2b;
+    font-family: 'Playfair Display', serif;
+    border-bottom: 2px solid #d7ccc8;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* ======== TEXTOS ======== */
+p, li, address {
+    line-height: 1.6;
+    font-size: 1.05em;
+}
+
+ul {
+    list-style-type: '🍞 ';
+    padding-left: 25px;
+}
+
+/* ======== TABELA ======== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+th {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 12px;
+    font-size: 1.1em;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #e0b083;
+}
+
+tr:nth-child(even) {
+    background-color: #fff8e1;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    background-color: rgba(139, 90, 43 );
+    color: #fff8e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 4px solid #e0b083;
+}
+
+footer h2 {
+    color: #ffe0b2;
+    border: none;
+}
+
+address {
+    font-style: normal;
+    margin-bottom: 15px;
+}
+
+#final {
+    font-size: 0.9em;
+    color: #f0e5d8;
+    margin-top: 20px;
+}
+
+/* ======== LINKS (se houver) ======== */
+a {
+    color: #ffe0b2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+    section {
+        padding: 20px;
+    }
+
+    #titulo {
+        font-size: 2.2em;
+    }
+
+    table {
+        font-size: 0.9em;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+
+.botao-whatsapp {
+  position: fixed;
+  bottom: 90px;
+  right: 25px;
+  background-color: #25D366;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+  z-index: 1000;
+}
+.botao-whatsapp:hover {
+  transform: scale(1.1);
+}
+.botao-whatsapp img {
+  width: 40px;
+  height: 40px;
+}
+
+/* --- Botão Voltar ao Topo --- */
+.botao-topo button{
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 999;
+  background-color: #8B5A2B; /* tom de pão dourado */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: background-color 0.3s, transform 0.3s;
+}
+#voltarTopo:hover {
+  background-color: #A0522D;
+  transform: scale(1.1);
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #834132;
+    border: #e0b083;
+    
+/* ======== BOTÃO DE ENVIO ======== */
+button {
+    background-color: rgb(153, 135, 33);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background-color: #6d4c41;
+    transform: scale(1.03);
+}
+}
+
+.testimonials {
+  background-color: #f6ded0; /* cor de fundo da seção */
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.testimonials h2 {
+  margin-bottom: 30px;
+  color: #6b4b3a;
+  font-size: 1.8em;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.card p {
+  font-size: 0.95em;
+  color: #4b3a36;
+}
+
+.card .author {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.card .stars {
+  margin-top: 10px;
+  color: #ffcc00;
+  font-size: 1.1em;
+}
+
+.card.destaque {
+  background-color: #a9826a;
+  color: #fff;
+}
+
+.card.destaque .stars {
+  color: #ffd700;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+
+.container{max-width:1200px;margin:0 auto}
+
+h1{margin:0;font-size:clamp(20px,3vw,28px);letter-spacing:0.2px}
+p.lead{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+  gap:var(--gap);
+  justify-content:center;
+}
+
+figure.card{
+  margin:0;
+  background:var(--card);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(15,15,15,0.06);
+  transition:transform .22s ease, box-shadow .22s ease;
+  cursor:zoom-in;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+figure.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(10,10,10,0.09);
+}
+
+.thumb{
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  background:linear-gradient(90deg,#eee,#f6f6f6);
+}
+
+figcaption{
+  width:100%;
+  padding:12px 14px;
+  font-size:0.95rem;
+  color:#333;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.meta{display:flex;flex-direction:column}
+.meta .title{font-weight:600}
+.meta .subtitle{font-size:0.86rem;color:var(--muted)}
+
+.badge{
+  background:var(--glass);
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:0.85rem;
+  color:var(--accent);
+  border:1px solid rgba(200,107,58,0.12)
+}
+
+.lightbox{
+  position:fixed;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg, rgba(10,10,10,0.55), rgba(10,10,10,0.85));
+  z-index:1200;
+  padding:28px;
+}
+
+.lightbox.open{display:flex}
+
+.lightbox-content{
+  max-width:1100px;
+  width:calc(100% - 48px);
+  background:transparent;
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.lightbox img{
+  width:100%;
+  height:auto;
+  max-height:80vh;
+  object-fit:contain;
+  border-radius:8px;
+  background:#111;
+}
+
+.controls{
+  position:absolute;
+  top:18px;
+  right:20px;
+  display:flex;
+  gap:8px;
+}
+
+.btn{
+  background:rgba(255,255,255,0.06);
+  color:#fff;
+  border:0;
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:1.05rem;
+  backdrop-filter: blur(4px);
+}
+
+.caption-area{
+  position:relative;
+  margin-top:8px;
+  text-align:center;
+  color:#fff;
+  font-size:1rem;
+}
+
+.nav-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(255,255,255,0.06);
+  border:0;
+  padding:12px;
+  border-radius:999px;
+  cursor:pointer;
+  color:#fff;
+  font-size:22px;
+}
+
+.nav-btn.prev{left:8px}
+.nav-btn.next{right:8px}

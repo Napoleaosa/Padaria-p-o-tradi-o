@@ -1,0 +1,641 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('Images/fundo\ com\ meio\ vazio.webp'); /* 💡 Imagem leve de balcão ou pães */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    color: #4e342e;
+}
+
+/* ======== TÍTULOS ======== */
+#titulo{
+     color: #fff8e1;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    text-shadow: 2px 2px #6d4c41;
+    margin: 0;
+     background-color: rgba(139, 90, 43, 0.9); /* marrom suave */
+    text-align: center;
+    padding: 30px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-bottom: 50px;
+    
+}
+
+
+h2 {
+    text-align: center;
+    color:  #D4A373;
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    text-shadow: 1px 1px #f8e4d1;
+    border-bottom: 3px solid #d7ccc8;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin: 40px auto 20px;
+    width: 100%;
+}
+
+/* ======== TABELAS ======== */
+
+table {
+ 
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 248, 240, 0.9);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 15px;
+    font-size: 1.1em;
+    letter-spacing: 0.5px;
+}
+
+/* Células */
+td {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #e0b083;
+    font-size: 1em;
+}
+
+/* Alternância de cor nas linhas */
+tr:nth-child(even) {
+    background-color: #fff8e1;
+}
+
+/* Efeito ao passar o mouse */
+tr:hover {
+    background-color: #ffe0b2;
+    transition: 0.3s;
+}
+
+/* ======== IMAGENS ======== */
+img {
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* ======== IFRAME (vídeo YouTube) ======== */
+iframe {
+    display: block;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+    table {
+        width: 95%;
+        font-size: 0.9em;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    iframe {
+        width: 90%;
+        height: 220px;
+    }
+
+    h2 {
+        font-size: 1.6em;
+    }
+}
+
+.comprar,  .Saiba-Mais{
+    background-color:#722F37;
+    color: #e0b083;
+    border-radius: 30px;
+}
+
+#botoes-de-comando{
+     display: flex;              /* Ativa o modo flexbox */
+    justify-content: center;    /* Centraliza os botões na horizontal */
+    gap: 20px;                  /* Espaço entre os botões */
+    margin: 40px 0;             /* Espaço acima e abaixo da section */
+  
+}
+
+#botoes-de-comando button{
+   background-color: #8b5a2b;
+    color: #e0b083;
+    border: none;
+    border-radius: 200px;
+    padding: 12px 25px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botoes-de-comando button:hover {
+    background-color: #6d4c41;
+    transform: scale(1.05);
+}
+
+
+/* ========================================================= */
+/* 📱 MEDIA QUERY PARA TELAS PEQUENAS (400px / até 600px) */
+/* ========================================================= */
+@media screen and (max-width: 600px) {
+
+    /* FORÇA O LAYOUT DE BLOCO (Empilhamento Vertical) */
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    /* OCULTA O CABEÇALHO DA TABELA (TH) */
+    thead {
+        display: none; 
+    }
+
+    /* ESTILIZA CADA LINHA (TR) COMO UM CARD */
+    tr {
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        padding: 10px;
+    }
+
+    /* ESTILIZA CADA CÉLULA (TD) COMO UMA LINHA DENTRO DO CARD */
+    td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        position: relative;
+        padding-left: 55%; /* Espaço reservado para o rótulo */
+        text-align: right;
+        min-height: 40px;
+    }
+    
+    /* 🏷️ MOSTRA O RÓTULO USANDO nth-child E content: */
+    /* Coluna 1: Imagem */
+    td:nth-of-type(1) { 
+        text-align: center !important;
+        padding-left: 10px;
+    }
+    td:nth-of-type(1):before {
+        content: none; /* Não precisa de rótulo para a imagem */
+    }
+
+    /* Coluna 2: Categoria (Pães, Bolos...) */
+    td:nth-of-type(2):before {
+        content: "Categoria: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+    
+    /* Coluna 3: Produto (Pão Francês, Bolo de Fubá...) */
+    td:nth-of-type(3):before {
+        content: "Produto: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+
+    /* Coluna 4: Descrição (Tradicional pão...) */
+    td:nth-of-type(4):before {
+        content: "Descrição: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+
+    /* Coluna 5: Preço (R$ 0,80...) */
+    td:nth-of-type(5):before {
+        content: "Preço: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+
+    /* Coluna 6: Ações (Botão Comprar) */
+    td:nth-of-type(6) {
+        text-align: center !important; 
+        padding-left: 10px;
+    }
+    td:nth-of-type(6):before {
+        content: "Ações: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+
+    /* Coluna 7: Saiba Mais (Botão Saiba Mais) */
+    td:nth-of-type(7) {
+        text-align: center !important;
+        padding-left: 10px;
+        border-bottom: none; /* Remove a linha divisória da última célula */
+    }
+    td:nth-of-type(7):before {
+        content: "Mais Info: ";
+        position: absolute; left: 10px; width: 45%; text-align: left; font-weight: bold; color: #6a4f4f;
+    }
+}
+    
+@media screen and (min-width: 1200px) {
+body{
+    font-size: 32px;
+}
+table{
+    width: 90%;
+}
+
+}
+/* style.css */
+:root{
+  --bg:#fff7f0;
+  --card:#fff;
+  --accent:#c86b3a;
+  --muted:#6b6b6b;
+  --glass: rgba(255,255,255,0.7);
+  --radius:14px;
+  --gap:16px;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:36px;
+}
+
+.container{max-width:1200px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+h1{margin:0;font-size:clamp(20px,3vw,28px);letter-spacing:0.2px}
+p.lead{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+  gap:var(--gap);
+  justify-content:center;
+}
+
+figure.card{
+  margin:0;
+  background:var(--card);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(15,15,15,0.06);
+  transition:transform .22s ease, box-shadow .22s ease;
+  cursor:zoom-in;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+figure.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(10,10,10,0.09);
+}
+
+.thumb{
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  background:linear-gradient(90deg,#eee,#f6f6f6);
+}
+
+figcaption{
+  width:100%;
+  padding:12px 14px;
+  font-size:0.95rem;
+  color:#333;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.meta{display:flex;flex-direction:column}
+.meta .title{font-weight:600}
+.meta .subtitle{font-size:0.86rem;color:var(--muted)}
+
+.badge{
+  background:var(--glass);
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:0.85rem;
+  color:var(--accent);
+  border:1px solid rgba(200,107,58,0.12)
+}
+
+.lightbox{
+  position:fixed;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg, rgba(10,10,10,0.55), rgba(10,10,10,0.85));
+  z-index:1200;
+  padding:28px;
+}
+
+.lightbox.open{display:flex}
+
+.lightbox-content{
+  max-width:1100px;
+  width:calc(100% - 48px);
+  background:transparent;
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.lightbox img{
+  width:100%;
+  height:auto;
+  max-height:80vh;
+  object-fit:contain;
+  border-radius:8px;
+  background:#111;
+}
+
+.controls{
+  position:absolute;
+  top:18px;
+  right:20px;
+  display:flex;
+  gap:8px;
+}
+
+.btn{
+  background:rgba(255,255,255,0.06);
+  color:#fff;
+  border:0;
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:1.05rem;
+  backdrop-filter: blur(4px);
+}
+
+.caption-area{
+  position:relative;
+  margin-top:8px;
+  text-align:center;
+  color:#fff;
+  font-size:1rem;
+}
+
+.nav-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(255,255,255,0.06);
+  border:0;
+  padding:12px;
+  border-radius:999px;
+  cursor:pointer;
+  color:#fff;
+  font-size:22px;
+}
+
+.nav-btn.prev{left:8px}
+.nav-btn.next{right:8px}
+
+@media (max-width:600px){
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+  .thumb{height:220px}
+  .nav-btn{padding:10px;font-size:18px}
+}
+
+.btn:focus, .nav-btn:focus, figure.card:focus{
+  outline:3px solid rgba(200,107,58,0.16);
+  outline-offset:3px;
+}
+
+/* --- formulário inline que aparece abaixo da linha do produto --- */
+.form-row td {
+  padding: 0;
+  background: #fff9f0;
+}
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.inline-form label { font-size: 0.95rem; }
+.inline-form input[type="number"] {
+  width: 80px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #d8c2a1;
+}
+
+.inline-form button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.inline-form .btn-add {
+  background: #2b8a3e;
+  color: white;
+}
+
+.inline-form .btn-cancel {
+  background: #b94a3a;
+  color: white;
+}
+
+/* pequenas melhorias no carrinho */
+#tabela-carrinho {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+#tabela-carrinho th, #tabela-carrinho td {
+  border: 1px solid #e7e2d8;
+  padding: 8px;
+  text-align: left;
+}
+
+
+/* Geral */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 20px;
+}
+
+h2 {
+  margin-top: 40px;
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #6d4c41;
+}
+
+/* Botões */
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Menu de quantidade */
+#menu-compra {
+  margin: 20px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+#menu-compra.oculto {
+  display: none;
+}
+
+/* Carrinho */
+#tabela-carrinho th, #tabela-carrinho td {
+  text-align: center;
+}
+
+
+/* --- ESTILOS PARA O MENU DE QUANTIDADE EM LINHA --- */
+
+#menu-compra-container {
+    /* Estilo do container que envolve o menu dentro do <td> */
+    padding: 8px 15px;
+    background-color: gold;
+    border: 1px solid #6d4c41;
+    border-radius: 4px;
+    margin: 5px 0;
+}
+
+.menu-conteudo-flex {
+    /* Usa Flexbox para alinhar todos os elementos horizontalmente */
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    gap: 10px; /* Espaçamento entre os elementos */
+    font-size: 0.9em;
+}
+
+.menu-conteudo-flex .info-produto {
+    /* Garante que as informações do produto ocupem o espaço necessário */
+    flex-shrink: 0; /* Não reduz o tamanho */
+    font-weight: 500;
+}
+
+/* Estiliza os botões de ação para ficarem mais compactos */
+.menu-conteudo-flex .btn-acao {
+    padding: 5px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+    white-space: nowrap; /* Impede quebras de linha nos botões */
+}
+
+#adicionar-compra {
+    background-color: #28a745; /* Verde */
+    color: white;
+}
+
+#adicionar-compra:hover {
+    background-color: #218838;
+}
+
+#cancelar-compra {
+    background-color: #dc3545; /* Vermelho */
+    color: white;
+}
+
+#cancelar-compra:hover {
+    background-color: #c82333;
+}
+
+/* Estilo para o input de quantidade para ser pequeno e alinhado */
+.menu-conteudo-flex #quantidade {
+    padding: 4px;
+    border: 1px solid #6d4c41;
+    border-radius: 3px;
+    text-align: center;
+}
+
+/* --- ESTILIZAÇÃO PARA A SEÇÃO DE TOTAL E BOTÃO DO CARRINHO (PADARIA TEMÁTICA) --- */
+
+/* 1. Estilização para o Parágrafo do Total */
+#total {
+    /* Destaca o valor total com um fundo sutil */
+    background-color: #f7f3e8; /* Cor de papel ou farinha, neutro e quente */
+    border: 1px solid #d4c2a8; /* Borda cor de pão integral ou rústico */
+    padding: 15px 20px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px; /* Cantos levemente arredondados */
+    font-size: 1.5em; /* Tamanho da fonte maior para destaque */
+    font-weight: 600;
+    
+    /* Usa a fonte Playfair Display para um toque clássico e "gourmet" */
+    font-family: 'Playfair Display', serif; 
+    color: #3e2723; /* Marrom escuro, cor de café ou chocolate */
+    text-align: right;
+    
+    /* Sombra suave para dar profundidade, como um pão na tábua */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 2. Estilização do Botão Limpar Carrinho */
+#limparCarrinho {
+    /* Estilo de botão "rústico" ou tradicional */
+    background-color: #a0522d; /* Cor marrom-claro/terra, como um bolo de fubá ou pão rústico */
+    color: #ffffff; /* Texto branco */
+    border: 2px solid #8b4513; /* Borda mais escura, cor de madeira ou chocolate */
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-family: 'Poppins', sans-serif; /* Fonte legível para botões */
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-left: auto;
+    display: flex;
+    width: 15%;
+height: fit-content;
+}
+
+/* Efeito Hover (ao passar o mouse) */
+#limparCarrinho:hover {
+    background-color: #8b4513; /* Fica mais escuro ao interagir, como um caramelo */
+    transform: translateY(-2px); /* Efeito sutil de "levantar" */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Efeito Ativo (ao clicar) */
+#limparCarrinho:active {
+    transform: translateY(0); /* Volta para a posição original */
+    box-shadow: none;
+}
+

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios de JavaScript</title>
+ 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #f4f4f4;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    #quadrado {
+      width: 150px;
+      height: 150px;
+      background-color: black;
+      margin-top: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 250px;
+      gap: 10px;
+    }
+
+    input, button {
+      padding: 8px;
+      font-size: 1em;
+    }
+
+    #mensagem {
+      margin-top: 10px;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Exercícios de JavaScript</h1>
+
+  <!-- Exercício 1 -->
+  <section>
+    <h2>Exercício 1 – Alterar texto com clique</h2>
+    <p id="texto1">Texto original</p>
+    <button id="botao1">Alterar texto</button>
+  </section>
+
+  <!-- Exercício 2 -->
+  <section>
+    <h2>Exercício 2 – Mudar cor ao passar o mouse</h2>
+    <div id="quadrado"></div>
+  </section>
+
+  <!-- Exercício 3 -->
+  <section>
+    <h2>Exercício 3 – Mostrar o que está digitando</h2>
+    <input type="text" id="campoTexto" placeholder="Digite algo...">
+    <p id="saidaTexto"></p>
+  </section>
+
+  <!-- Exercício 4 -->
+  <section>
+    <h2>Exercício 4 – Formulário com preventDefault</h2>
+    <form id="meuFormulario">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="mensagem"></p>
+  </section>
+
+  <script src="aula_18.js"></script>
+</body>
+</html>

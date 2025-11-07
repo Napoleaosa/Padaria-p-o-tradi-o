@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Exemplo de FlexBox</h1>
+
+    <section class="caixa-pai2">
+        <section class="caixa-filho2">A</section>
+        <section class="caixa-filho2">B</section>
+        <section class="caixa-filho2">C</section>
+        <section class="caixa-filho2">D</section>
+        <section class="caixa-filho2">E</section>
+        <section class="caixa-filho2">F</section>
+    </section>
+
+
+
+    <h1>Exemplos de GRID</h1>
+
+    <section class="caixa-pai1">
+        <section class="caixa-filho1">1</section>
+        <section class="caixa-filho1">2</section>
+        <section class="caixa-filho1">3</section>
+        <section class="caixa-filho1">4</section>
+        <section class="caixa-filho1">5</section>
+        <section class="caixa-filho1">6</section>
+    </section>
+</body>
+</html>
+
+/*flexbox*/
+
+.caixa-pai2 {
+    display: flex; /*ativa o flexbox*/
+    justify-content: space-evenly; /*espaço entre os itens identicos*/
+    align-items: center; /*alinha os itens verticalmente dentro da linha */
+    align-content: space-between; 
+    padding: 15px;
+    background-color: #f9f9f9;
+
+}
+
+.caixa-filho2 {
+    background-color: #2196f6;
+    color: white;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin: 5px;
+
+}
+
+
+
+.caixa-pai1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+.caixa-filho1 {
+    background-color: green;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    border-radius: 8px;
+}
+
+GALERIA COM GRID 
+
+<section>
+    <h2>Galeria</h2>
+    <section class="grid-galeria">
+    <img class="galeria" src="pao-frances.jpg" alt="Pão Francês" />
+    <img class="galeria" src="bolo-choc.jpg" alt="Bolo de Chocolate" />
+    <img  class="galeria"src="sonho-de-creme.jpg" alt="sonho de creme">
+    <img class="galeria" src="pao-doce.jpg" alt="pao doce">
+    <img class="galeria" src="cafe-expresso.jpg" alt="cafe expresso">
+    <img  class="galeria" src="misto-quente.jpg" alt="misto quente">
+  </section>
+  </section>
+
+
+PRODUTOS E CARDS COM FLEXBOX
+<section class="produtos">
+          <h2>Produtos</h2>
+          <section class="galeria-produtos">
+            <section class="item">🥖 Pão Francês - R$ 0,50</section>
+            <section class="item">🍫 Bolo de Chocolate - R$ 15,00</section>
+            <section class="item">🍩 Sonho de Creme - R$ 5,00</section>
+            <section class="item">🍯 Pão Doce - R$ 2,00</section>
+            <section class="item">☕ Café Expresso - R$ 4,00</section>
+            <section class="item">🥪 Misto Quente - R$ 5,00</section>
+          </section>
+        </section>
+
+
+
+        <!--depoimentos-->
+
+        <section class="depoimentos">
+          <h2>O que dizem nossos clientes</h2>
+          <section class="cards">
+            <section class="card">"O melhor pão quentinho do bairro!" <section class="stars"><br>★★★★★</section><br><strong>- Lethicia Carvalho</strong></section>
+            <section class="card">"Atendimento maravilhoso" <section class="stars"><br>★★★★★</section><br><strong>- Tatiane Pessoa</strong></section>
+            <section class="card">"Doces e salgados incriveis" <section class="stars"><br>★★★★★</section><br><strong>- Jefferson</strong></section>
+          </section>
+        </section>
+
+        CSS DA GALERIA DE IMAGENS, PRODUTOS E CARDS. 
+
+.galeria-produtos {
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.item{
+    background-color: #fef5e7;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    font-weight: bold;
+    margin: 10px;
+}
+
+
+.item:hover {
+    transform: scale(1.1);
+    background-color: #ffebcd;
+    cursor: pointer;
+}
+
+
+
+.depoimentos {
+    background-color: #fdf2e0;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.cards {
+    display: flex;
+    gap:15px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+.card {
+    
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    text-align: center;
+    width: 200px;
+
+}
+
+
+.card:hover{
+    transform: scale(1.1);
+    background-color: #fff8f0;
+    cursor: pointer;
+}
+
+.stars {
+    color: #ffd770;
+    font-size: 18px;
+}
+
+
+
+console.log("Hello, World!!!!")
+
+console.log("Meus primeiros passos com JS")
+
+//alert("Bem vindo mais uma vez ao JS!")
+
+const elementoMensagem = document.getElementById('mensagem')
+elementoMensagem.textContent = "Hello, estou manipulando o HTML com JS"
+//Procura no html um elemento com id=mensagem e nao encontra nada e ele altera o conteudo de texto dentro da tag p
+
+let nome = "Tati"
+console.log(nome)
+
+let nome1 = "Lethicia"
+console.log(nome1)
+
+const PI = 3.14159
+console.log(PI)
+
+
+let mensagem = "Isso é uma string"
+let nomeCompleto = "Maria Silvaaaaa"
+//let saudacaoComNome = `Olá, ${nomeCompleto}` //é um jeito moderno do ES6+ de criar strings no js usando crases 
+let saudacaoComNome = "Olá, " +nomeCompleto; //concatenação é juntar texto e/ou variaveis para forma uma string
+console.log(saudacaoComNome)  
+
+//tipos de dados (number)
+
+let idade = 30; 
+let precoProduto = 49.99
+let resultadoCalculo = idade + precoProduto
+console.log(`O resultado do calculo é ${resultadoCalculo.toFixed(2)}`) //template literals.
+console.log("O resultado do calculo é " +resultadoCalculo) //concatenação.
+
+// tipos de dados (Bollean)
+let estaLogado = true;
+let temPermissao = false;
+console.log(estaLogado)
+
+
+let maiorDeIdade = true;
+
+if (maiorDeIdade) {
+    console.log("Pode entrar no site")
+} else {
+    console.log("Acesso Negado")
+}
+
+// tipos de dados (null)
+let usuarioAtual = null
+console.log(usuarioAtual)
+
+//tipos de dados (Undefined)
+let cidade 
+console.log(cidade)
+
+//tipos de dados (objeto)
+// obj é uma estrutura de dados que serve para armazenar infos em pares de chaves e valores.
+let carro = {
+    marca: "Chevrolet",
+    modelo: "Tracker",
+    ano: 2023,
+    ligar: function() {
+        console.log("Carro Ligado")
+    }
+};
+
+console.log("Meu carro é um " + carro.marca, carro.modelo, carro.ano) //concatenação
+console.log(`Meu carro é um ${carro.modelo} ${carro.ano}`) //template literals
+console.log(carro.ligar())
+
+
+// Array (é um estrutura de dados usada para armazenar varios valores em uma unica variavel.)
+
+let frutas = ["Maçã", "Banana", "Morango"] //indice 0 = maça, indice 1 = banana, indice 2 = morango
+console.log(frutas[2]) // saida vai ser morango, pq ta no indice 2
+console.log(frutas.length) // quantidades
+
+
+// exemplo com operadores aritmeticos 
+let precoUnitario = 20
+let quantidade = 3 
+let total = precoUnitario * quantidade
+console.log("Total da compra é " +total)
+
+//contador
+let contador = 0 
+contador ++ 
+console.log(contador)
+
+
+//operadores de comparação
+
+let numero1 = 10 //isso é um numero 
+let texto10 = "10" // isso é uma string
+
+console.log(numero1 == texto10) //saida true, pq comparou o numero e ignorou o tipo de dados
+console.log(numero1 === texto10) //saida false, pq ele comparou o numero e o tipo de dados
+
+let idadeMinima = 18
+let idadeUsuario = 20
+
+console.log(idadeUsuario >= idadeMinima) //true, pq 20 é maior que 18
+
+
+let temDinheiro = true
+let temCartao = false
+
+let possoComprarComAmbos = temDinheiro && temCartao; // false
+
+let possoComprarComUmOuOutro = temDinheiro || temCartao //saida true
+
+let estaLogadoo = false;
+let naoEstaLogado = !estaLogadoo // naoEstaLogado = true
+
+console.log(naoEstaLogado) //saida true.
+
+
+
+//funcao normal
+
+function calculo(a, b) {
+    return a + b
+}
+
+console.log(calculo(10,5))
+
+//modelo arrow function
+
+let calculo2 = (a, b) => a + b
+console.log(calculo2(20, 20))
+
+let calculo3 = (c, d) => c % d
+console.log(calculo3(20, 6))
+
+

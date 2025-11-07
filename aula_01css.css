@@ -1,0 +1,85 @@
+h1{
+    color: red;
+    background-color: grey;
+    font-size: 100;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#text-sec{
+color: green;
+font-size: 60;
+}
+
+.importante{
+    color: blue;
+    background-color: yellow;
+    font-weight: bold;
+}
+
+body{
+    background-color: gold;
+    background-image: url(Images/pao.webp);
+    background-repeat: no-repeat;       
+    background-size: cover;             
+    background-attachment: fixed;   
+    background-position: center;          
+}
+
+
+/* Caixa do formulário */
+.form-container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+   justify-content: center;     
+}
+
+/* Título do formulário */
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333333;
+}
+
+/* Campos do formulário */
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: none;
+  transition: 0.3s;
+}
+
+/* Efeito ao focar nos campos */
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 5px rgba(26, 115, 232, 0.5);
+  outline: none;
+}
+
+/* Botão enviar */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no botão */
+.form-container button:hover {
+  background-color: #0c56c1;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro - Pão & Tradição</title>
+<link rel="stylesheet" href="formulario_cad.css">
+</head>
+<body>
+
+    <header>
+        <h1>Faça seu Cadastro</h1>
+        <p>Cadastre-se para comprar nossos produtos!</p>
+    </header>
+
+    <main>
+        <form class="formulario-cadastro">
+
+            <!-- DADOS PESSOAIS -->
+            <fieldset class="secao">
+                <legend>Dados Pessoais:</legend>
+
+                <label>Nome Completo:</label>
+                <input type="text" name="nome" required>
+
+                <label>Idade:</label>
+                <input type="number" name="idade" min="0" max="120" required>
+
+                <label>Gênero:</label>
+                <select name="genero" required>
+                    <option value="">Selecione...</option>
+                    <option>Feminino</option>
+                    <option>Masculino</option>
+                    <option>Prefiro não informar</option>
+                </select>
+
+                <label>E-mail:</label>
+                <input type="email" name="email" required>
+
+                <label>Telefone:</label>
+                <input type="tel" name="telefone" placeholder="(00) 00000-0000" required>
+
+                <label>Data de Nascimento:</label>
+                <input type="date" name="nascimento" required>
+            </fieldset>
+
+            <!-- ENDEREÇO -->
+            <fieldset class="secao">
+                <legend>Endereço:</legend>
+
+                <label>CEP:</label>
+                <input type="text" name="cep" placeholder="00000-000" required>
+
+                <label>Estado:</label>
+                <select name="estado" required>
+                    <option value="">Selecione...</option>
+                    <option>SP</option>
+                    <option>RJ</option>
+                    <option>MG</option>
+                    <option>RS</option>
+                    <option>BA</option>
+                    <option>PE</option>
+                    <option>Outros</option>
+                </select>
+
+                <label>Cidade:</label>
+                <input type="text" name="cidade" required>
+
+                <label>Rua:</label>
+                <input type="text" name="rua" required>
+
+                <label>Número:</label>
+                <input type="text" name="numero" placeholder="Nº" required>
+
+                <label>Complemento:</label>
+                <input type="text" name="complemento" placeholder="Bloco, Ap..." >
+            </fieldset>
+
+            <!-- BOTÃO -->
+            <div class="botoes">
+                <button type="submit" class="enviar">Cadastrar Novo Usuário</button>
+            </div>
+
+        </form>
+    </main>
+
+       <footer>
+        <h2 id="contato">Contato</h2>
+        <address>
+            Endereço: Rua das Flores, 123 - Centro, São Paulo - SP <br>
+            Telefone: (11) 3456-7890 <br>
+            Email: contato@paodourado.com.br <br>
+        </address>
+        <p id="final">&copy; 2025 Padaria Pão & Tradição - Todos os direitos reservados.</p>
+    </footer>
+
+ <script src="formulario_cad.js"></script>
+
+</body>
+</html>

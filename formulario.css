@@ -1,0 +1,128 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url(Images/fundoescuro.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #4e342e;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fundo semi-transparente para destacar o formulário */
+form {
+    background-color: rgba(255, 248, 240, 0.9);
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+/* ======== TÍTULOS ======== */
+h1 {
+
+  text-align: center;
+  font-size: 2.5em;
+  border-radius: 30px;
+
+  /* 🔽 Centraliza o bloco e define o tamanho */
+  width: 60%;           /* ajuste como quiser */
+  margin: 30px auto;     /* centraliza horizontalmente */
+  padding: 20px;
+      color: #fff8e1;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    text-shadow: 2px 2px #6d4c41;
+    
+     background-color: rgba(139, 90, 43, 0.9); /* marrom suave */
+    text-align: center;
+    padding: 30px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #8b5a2b;
+    margin-top: 25px;
+    border-bottom: 2px solid #e0b083;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* ======== CAMPOS DO FORMULÁRIO ======== */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #d7ccc8;
+    border-radius: 10px;
+    background-color: #fff8e1;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #8b5a2b;
+    outline: none;
+    background-color: #fff3e0;
+}
+
+/* ======== BOTÕES DE ESCOLHA ======== */
+label input[type="radio"] {
+    margin-right: 5px;
+}
+
+label input[type="radio"]:checked + span {
+    font-weight: bold;
+    color: #5d4037;
+}
+
+/* ======== BOTÃO DE ENVIO ======== */
+button {
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background-color: #6d4c41;
+    transform: scale(1.03);
+}
+
+/* ======== TEXTAREA ======== */
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}

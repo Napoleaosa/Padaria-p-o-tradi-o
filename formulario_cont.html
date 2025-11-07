@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Padaria Bons Sonhos</title>
+<link rel="stylesheet" href="form_cont.css">
+</head>
+<body>
+
+    <header>
+        <h1>Deseja falar conosco?</h1>
+        <p>Preencha o formulário abaixo:</p>
+    </header>
+
+    <main>
+        <form class="formulario-contato">
+            <p class="aviso"><strong>Preencha todos os campos obrigatórios:</strong> <span>*</span></p>
+
+            <fieldset class="secao">
+                <legend>Formulário de Contato:</legend>
+
+                <label>Nome Completo: <span>*</span></label>
+                <input type="text" name="nome" required>
+
+                <label>E-mail: <span>*</span></label>
+                <input type="email" name="email" required>
+
+                <label>Telefone:</label>
+                <input type="tel" name="telefone" placeholder="(00) 00000-0000">
+
+                <label>Assunto da Mensagem: <span>*</span></label>
+                <select name="assunto" required>
+                    <option value="">Selecione...</option>
+                    <option>Dúvidas</option>
+                    <option>Elogios</option>
+                    <option>Sugestões</option>
+                    <option>Reclamações</option>
+                    <option>Outros</option>
+                </select>
+
+                <label>Mensagem:</label>
+                <textarea name="mensagem" placeholder="Digite sua mensagem aqui..." required></textarea>
+
+                <div class="botoes">
+                    <button type="reset" class="limpar">Limpar Campos</button>
+                    <button type="submit" class="enviar">Enviar Mensagem</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p>© Todos os direitos autorais reservados para a Padaria Pão & Tradição.</p>
+    </footer>
+
+<script src="formulario_cont.js"></script>
+    
+</body>
+</html>

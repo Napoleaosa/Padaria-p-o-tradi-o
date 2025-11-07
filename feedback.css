@@ -1,0 +1,145 @@
+:root {
+    --cor-fundo: #fde6dc;
+    --cor-fundo-form: #fff0eb;
+    --cor-texto: #8b5e3c;
+    --cor-borda: #a97c6e;
+}
+
+body {
+     display: flex;
+    justify-content: center; /* centraliza na horizontal */
+    align-items: center;     /* centraliza na vertical */
+    min-height: 100vh;       /* altura total da tela */
+    flex-direction: column;  /* mantém header e form empilhados */
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    background-image: url(Images/fundo-basico.webp);
+}
+
+header {
+    
+    position: absolute;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #c28c6a;
+        background-color: rgba(139, 90, 43); /* marrom suave */
+         color: #fff8e1;
+         width: 100%;
+
+
+       
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+    color: bla;
+    margin: 0;
+    font-size: 1.8rem;
+
+}
+
+.container {
+     
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+form.form-feedback {
+    background-color: var(--cor-fundo-form);
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-borda);
+}
+
+fieldset {
+    border: none;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid var(--cor-borda);
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.avaliacao {
+    display: flex;
+    justify-content: space-between;
+    max-width: 200px;
+    margin: 5px 0 15px;
+}
+
+.avaliacao input {
+    display: none;
+}
+
+.avaliacao label {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.avaliacao input:checked ~ label,
+.avaliacao label:hover,
+.avaliacao label:hover ~ label {
+    color: gold;
+}
+
+.botao-enviar {
+    text-align: center;
+    margin-top: 15px;
+}
+
+button {
+    background-color: var(--cor-borda);
+    color: var(--cor-fundo);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-texto);
+}
+
+
+footer {
+    background-color: rgba(139, 90, 43 );
+    color: #fff8e1;
+    text-align: center;
+    width: 100%;
+    margin-top: 50px;
+    border-top: 4px solid #e0b083;
+position: fixed; /* Tira o elemento do fluxo normal e o fixa na viewport */
+    bottom: 0; /* Cola na parte inferior da tela */
+}

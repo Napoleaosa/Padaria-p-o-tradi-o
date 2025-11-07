@@ -1,0 +1,88 @@
+
+ /* ======== 1. Position: static, relative e absolute ======== */
+.caixa {
+  width: 150px;
+  height: 150px;
+  color: white;
+  text-align: center;
+  line-height: 150px;
+  font-weight: bold;
+  margin: 10px;
+}
+
+.static {
+  background: crimson;
+  position: static;
+}
+
+.relative {
+  background: darkblue;
+  position:relative 
+  
+  
+}
+
+.absolute {
+  background: seagreen;
+  position: absolute;
+  top: 50px;
+  left: 250px;
+}
+
+/* Caixa filha dentro da relative */
+.filha {
+  width: 70px;
+  height: 70px;
+  background: gold;
+  color: black;
+  line-height: 70px;
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+
+/* ======== 2. Botão fixo ======== */
+.btn-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-fixo:hover {
+  background: blue;
+}
+
+/* ======== 3. Overflow ======== */
+.caixa-overflow {
+  width: 250px;
+  height: 100px;
+  border: 2px solid black;
+  margin: 20px 0;
+  padding: 5px;
+}
+
+.hidden { overflow: hidden; }
+.scroll { overflow: scroll; }
+.auto { overflow: auto; }
+
+/* ======== 4. Float ======== */
+section {
+  border: 2px solid #555;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+section img {
+  float: right;
+  width: 250px;
+  margin-left: 10px;
+  height:  150px;
+}
